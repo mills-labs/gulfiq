@@ -1,0 +1,85 @@
+field_code,common_name,operator_verified,operator_agrees,discovery_year,first_production_year,confidence,name_source,operator_source,notes
+MC807,Mars / Olympus (Mars B),Shell,yes,1989,1996,high,https://www.offshore-technology.com/projects/mars/,https://en.wikipedia.org/wiki/Olympus_tension_leg_platform,"Mars discovered 1989 (discovery well on MC763), first production 1996; Olympus (Mars B) first oil 2014."
+MC776,Thunder Horse / North Thunder Horse,BP,yes,1999,2008,high,https://en.wikipedia.org/wiki/Thunder_Horse_Oil_Field,https://ports.marinelink.com/oilrigs/rig/n-thunder-horse-mc776--bp,"Thunder Horse main field is on MC778; the MC776 rig-database entry is North Thunder Horse (BP, with a Murphy entry also listed)."
+VK956,Ram Powell,Talos Energy,yes,,,high,https://ports.marinelink.com/oilrigs/rig/rampowell-vk956--talos-petroleum,https://www.bsee.gov/sites/bsee.gov/files/vk-965-talos-21-nov-2020.pdf,Shell was the original operator; BSEE 2020 incident report names Talos as owner and operator of the Ram Powell TLP.
+VK786,Petronius,Chevron,yes,1995,2000,high,https://en.wikipedia.org/wiki/Petronius_(oil_platform),https://ports.marinelink.com/oilrigs/rig/petronius-vk786--chevron,Texaco discovery well VK786-1 in 1995; Texaco (now Chevron) operator with Marathon 50% at start-up.
+WR759,Jack / St. Malo,Chevron,yes,2004,2014,high,https://www.offshore-technology.com/projects/jackstmalodeepwaterp/,https://ports.marinelink.com/oilrigs/rig/jack-wr759--chevron,Discovery year is for Jack (2004); St. Malo (WR678) was discovered 2003; first production Dec 2014.
+MC607,Ballymore / East Anstey,BP / Chevron,unverified,,,low,https://ports.marinelink.com/oilrigs/rig/ballymore-mc607--chevron,https://ports.marinelink.com/oilrigs/rig/east-anstey-mc607--bp,"Rig database lists Ballymore (Chevron) and East Anstey (BP) on MC607; cannot reconcile with BSEE production from 1997, so the field identity is uncertain."
+SP089,South Pass Block 89,,unverified,,,low,none found,,Energy XXI recompleted wells here in 2011 per a press release; the link to Cox Operating was not confirmed by any source found.
+MC657,Coulomb,Shell,yes,,,high,https://ports.marinelink.com/oilrigs/rig/coulomb-mc657--shell,https://www.ogj.com/drilling-production/article/17292333/shell-starts-gas-production-from-deepwater-coulomb-development-in-gulf-of-mexico,Coulomb spans MC657 and MC613; start-up year not confirmed from the sources read.
+MC300,Marmalard,Murphy Oil,yes,,,medium,https://ports.marinelink.com/oilrigs/rig/marmalard-mc300--murphy,https://ports.marinelink.com/oilrigs/rig/marmalard-mc300--murphy,"Murphy acquired LLOG deepwater assets (2019 report), consistent with LLOG as all-time top operator; single secondary source for operator."
+VK783,Tahoe,W&T Offshore,yes,1984,,high,https://wtoffshore.com/operations/viosca-knoll,https://wtoffshore.com/operations/viosca-knoll,Shell discovered Tahoe in 1984; W&T acquired its interest from Shell in 2010.
+WR508,Stones,Shell,yes,2005,2016,high,https://www.offshore-technology.com/projects/stones-field-gulf-mexico/,https://www.offshore-mag.com/production/article/16769284/shell-starts-up-stones-in-the-ultra-deepwater-gulf-of-mexico,Turritella FPSO host; discovery well drilled 2005; production start September 2016.
+EI266,Eugene Island Block 266,GOM Shelf LLC,no,,,low,none found,https://www.data.bsee.gov/PDFDocs/Scan/UNITS/2/2145.pdf,"BSEE unit exhibit (2023) and a GlobalData profile name GOM Shelf rather than Sanare; the two companies may be affiliates, which was not checked."
+MC109,Amberjack,Talos Energy,yes,,,high,https://ports.marinelink.com/oilrigs/rig/amberjack-mc109--talos-petroleum,https://www.sec.gov/Archives/edgar/data/1724965/000156459020010495/talo-10k_20191231.htm,"Talos FY2019 10-K: field spans MC108, 109 and 110 with platform on MC109; earlier operator Stone Energy."
+EW921,Spruance,LLOG Exploration,yes,,,low,https://ports.marinelink.com/oilrigs/rig/spruance-ew921--llog-exploration-offshore,https://ports.marinelink.com/oilrigs/rig/spruance-ew921--llog-exploration-offshore,"Spruance (found 2019, first production June 2022) sits on EW921/EW877 but BSEE shows production since 1996, so the BSEE field likely includes other older production."
+GB668,Gunnison,Anadarko (now Occidental),yes,,,medium,https://offshore-technology.com/?p=134086,https://offshore-technology.com/?p=134086,"Industry profile names Anadarko as operator; Anadarko is now part of Occidental (stated from general knowledge, not from the profile)."
+SM128,South Marsh Island Block 128,,unverified,,,low,not checked,,Not searched within time budget.
+ST054,South Timbalier Block 54,,unverified,,,low,not checked,,Not searched within time budget.
+MC354,Mississippi Canyon Block 354,,unverified,,,low,none found,,No source found for MC354.
+ST172,South Timbalier Block 172,,unverified,,,low,not checked,,Not searched within time budget.
+MC393,Vicksburg,Shell,yes,,2019,high,https://ports.marinelink.com/oilrigs/rig/appomattox-mc392--shell,https://www.offshore-technology.com/projects/appomattox-deepwater-development-gulf-of-mexico/,Vicksburg is on MC393 and was developed with Appomattox (MC392); sources disagree on Vicksburg discovery date (2007 vs 2013); production for both began May 2019.
+WR469,Chinook (Cascade/Chinook),Murphy Oil,yes,,,medium,https://worldoil.com/news/2025/3/13/murphy-oil-to-acquire-bw-pioneer-fpso-in-gulf-of-america-for-125-million/,https://worldoil.com/news/2025/3/13/murphy-oil-to-acquire-bw-pioneer-fpso-in-gulf-of-america-for-125-million/,Murphy bought the BW Pioneer FPSO in 2025 (BW Offshore operates the vessel under contract); Chinook is on WR469 and WR425.
+MC397,Mississippi Canyon Block 397,,unverified,,,low,none found,,"A search summary indicated a Cox SOP request for the MC397 Unit, but the document URL was not retained so it is not cited."
+SP062,South Pass Block 62,,unverified,,,low,not checked,,Not searched within time budget.
+MC698,Big Bend,Talos Energy,yes,2012,2015,high,https://www.oedigital.com/engineering/item/10720-noble-brings-big-bend-online,https://ports.marinelink.com/oilrigs/rig/big-bend-mc698--quarternorth-energy,Discovery announced Nov 2012 (W&T); Noble first production Oct 2015; Talos acquired QuarterNorth.
+HI368A,HI368A,,unverified,,,low,not checked,,Not searched within time budget.
+GC039,Green Canyon Block 39,Talos Energy,yes,,,medium,none found,https://ports.marinelink.com/oilrigs/rig/gc039--quarternorth-energy,Rig database lists GC039 as a QuarterNorth asset now operated by Talos; no project name found.
+SP049,South Pass Block 49,,unverified,,,low,not checked,,Not searched within time budget.
+GB083,Garden Banks Block 83,,unverified,,,low,none found,,No source found for GB083.
+MC311,Mississippi Canyon Block 311,,unverified,,,low,none found,,No source found for MC311.
+MC503,Appaloosa,Eni,yes,,2011,high,https://en.wikipedia.org/wiki/Appaloosa_oil_field,https://ports.marinelink.com/oilrigs/rig/appaloosa-mc503--eni,"Appaloosa (MC459 unit incl. parts of MC503/504) first production July 2011 per Eni; BSEE record starts 2007, so earlier production on this block code is unexplained."
+MC948,Gunflint,Talos Energy,yes,,2016,high,https://www.offshore-technology.com/projects/gunflint-oil-field-gulf-of-mexico/,https://ports.marinelink.com/oilrigs/rig/gunflint-mc948--quarternorth-energy,Noble start-up 2016 via Gulfstar One; Talos acquired QuarterNorth; one source reports the asset as shut in.
+LL399,Cheyenne,Anadarko Petroleum (now Occidental),yes,,,medium,https://www.offshore-mag.com/drilling-completion/article/16791883/anadarko-transocean-complete-deepest-subsea-well,https://webarchive.library.unt.edu/web/20090825102940/http:/www.gomr.mms.gov/homepg/offshore/deepwatr/deeptbl2.html,Cheyenne is on lease G23480 (LL399) per a 2009 MMS table; source is dated and field last reported production 2015.
+EI258,Eugene Island Block 258,,unverified,,,low,none found,,A GlobalData profile exists for Eugene Island 258 but no project name or current operator was found.
+EB158,East Breaks Block 158,,unverified,,,low,none found,,No source tied East Breaks 158 to an operator; Fieldwood was the last reporter (field inactive after 2022).
+MC755,Anduin,ATP Oil & Gas,yes,2005,,medium,https://www.offshore-mag.com/subsea/article/16796947/atp-planning-more-tiebacks-to-gomez,https://www.offshore-mag.com/subsea/article/16796947/atp-planning-more-tiebacks-to-gomez,Anduin on MC755 tied back to ATP Gomez hub (MC711); 2005 is the year the discovery well was drilled; ATP is defunct and the field last reported in 2013.
+EI053,Eugene Island Block 53,,unverified,,,low,not checked,,Not searched within time budget.
+MP073,Main Pass Block 73,,unverified,,,low,not checked,,Not searched within time budget.
+GC184,Jolliet,MC Offshore Petroleum,yes,,,medium,https://offshore-technology.com/?p=164588,https://offshore-technology.com/?p=164588,"GlobalData-based profile; a 2009 MMS list named Pyramid GOM as operator, so operator has changed over time."
+MC427,La Femme,Beacon Growthco Operating,yes,,,medium,https://ports.marinelink.com/oilrigs/rig/la-femmebwo-mc427--beacon-growthco,https://hartenergy.com/activity-highlights/beacon-offshore-schedules-development-test-mississippi-canyon-block-427-189783,"Developed by LLOG, now majority owned and operated by Beacon."
+SP027,South Pass Block 27,,unverified,,,low,not checked,,Not searched within time budget.
+EI208,Eugene Island Block 208,,unverified,,,low,not checked,,Not searched within time budget.
+MO961,Mobile Block 961,,unverified,,,low,not checked,,Not searched within time budget.
+SS299,Ship Shoal Block 299,,unverified,,,low,not checked,,Not searched within time budget.
+SS072,Ship Shoal Block 72,,unverified,,,low,not checked,,Not searched within time budget.
+GC432,Samurai,Murphy Oil,yes,,2022,high,https://ports.marinelink.com/oilrigs/rig/samurai-gc432--murphy-oil,https://www.oilfieldtechnology.com/drilling-and-production/13042022/murphy-oil-achieves-first-oil-at-deepwater-gulf-of-mexico-project/,"Khaleesi/Mormont/Samurai first oil 2022 via King's Quay FPS (GC433); Murphy 50%, Ridgewood 50%."
+GB602,Garden Banks Block 602,,unverified,,,low,none found,,No source found for GB602.
+WC543,West Cameron Block 543,,unverified,,,low,not checked,,Not searched within time budget.
+GC299,Clipper,,unverified,,,medium,https://www.ogj.com/general-interest/article/17269371/atp-acquires-interest-in-green-canyon-blocks,,Clipper (GC299/300) was ATP/Shell in 2008; no source links Murphy to GC299 so current operator is unverified.
+EW914,Ewing Bank Block 914,,unverified,,,low,none found,,No source found for Ewing Bank 914.
+WD027,West Delta Block 27,,unverified,,,low,not checked,,Not searched within time budget.
+GB409,Garden Banks Block 409,,unverified,,,low,none found,,No source found for GB409.
+GC136,Green Canyon Block 136,,unverified,,,low,none found,,No source found for GC136.
+GB516,Serrano,,unverified,,,medium,https://www.offshore-technology.com/projects/serrano_oregano/,,Sources show Shell as the Serrano developer (tied back to Auger); field inactive after 2013 and current operator not confirmed.
+SM166,South Marsh Island Block 166,,unverified,,,low,not checked,,Not searched within time budget.
+VR331,Vermilion Block 331,,unverified,,,low,not checked,,Not searched within time budget.
+MC816,Taggart,LLOG Exploration,yes,2013,,high,https://www.nsenergybusiness.com/?p=286582,https://hartenergy.com/activity-highlights/llog-hits-97-ft-net-pay-two-miocene-zones-offshore-taggart-prospect-190649,Discovered Sept 2013; tieback to Devils Tower spar (MC773); production start not confirmed.
+MC525,Mississippi Canyon Block 525,,unverified,,,low,not checked,,Not searched within time budget.
+VK742,Prosperity,,unverified,,,low,https://www.woodmac.com/reports/upstream-oil-and-gas-petronius-612264,,Name from a Wood Mackenzie contents listing 'Prosperity (VK 742)' only; operator not confirmed.
+MP107,Main Pass Block 107,,unverified,,,low,not checked,,Not searched within time budget.
+MP129,Main Pass Block 129,,unverified,,,low,not checked,,Not searched within time budget.
+EB597,Balboa,Apache,yes,,2010,high,https://www.ogj.com/home/article/17264852/apache-starts-production-from-balboa-in-deepwater-gulf,https://prnewswire.com/news-releases/apache-commences-production-from-balboa-east-breaks-597-its-first-operated-deepwater-development-in-the-gulf-of-mexico-113002154.html,"First well on production 28 Dec 2010, announced Jan 2011; 6-mile tieback to Boomvang spar."
+GC944,Winterfell,Beacon Offshore Energy,yes,,,medium,https://ports.marinelink.com/oilrigs/rig/winterfell-gc943gc944--beacon,https://ports.marinelink.com/oilrigs/rig/winterfell-gc943gc944--beacon,BOE Exploration & Production is assumed (not stated in a source) to be Beacon's operating entity.
+GC490,Green Canyon Block 490,,unverified,,,low,none found,,No source found for GC490.
+GC137,Green Canyon Block 137,,unverified,,,low,none found,,No source found for GC137.
+EW988,Ewing Bank Block 988,,unverified,,,low,none found,,"A dated GlobalData profile names Mobil as operator with W&T as owner, which does not describe the current operator."
+SS110,Ship Shoal Block 110,,unverified,,,low,not checked,,Not searched within time budget.
+SS078,Ship Shoal Block 78,,unverified,,,low,not checked,,Not searched within time budget.
+GB388,Cooper,,unverified,,1995,medium,https://www.ogj.com/general-interest/companies/article/17234485/subsea-technology-progress-buoys-gulf-of-mexico-deepwater-action,,Enserch Exploration floating production facility on GB388 started Sept 1995; Newfield acquired 60% via EEX in 2002 but operator role not stated.
+MC609,Calliope,Murphy Oil,yes,,,medium,https://www.offshore-technology.com/marketdata/oil-gas-field-profile-calliope-conventional-oil-field-us/,https://www.offshore-technology.com/marketdata/oil-gas-field-profile-calliope-conventional-oil-field-us/,"GlobalData profile places Calliope on MC609 and MC565, operated by Murphy."
+AT063,Atwater Valley Block 63,,unverified,,,low,not checked,,Not searched within time budget.
+GC177,Green Canyon Block 177,,unverified,,,low,none found,,No source found for GC177.
+GC416,Green Canyon Block 416,,unverified,,,low,not checked,,Not searched within time budget.
+AC380,Blacktip,,unverified,,,low,https://www.upstreamonline.com/hardcopy/1510615/wildcat-on-radar-for-alaminos-canyon-blocks-380-and-424,,"Sources conflict on Blacktip (Shell-operated per one, LLOG lease per BOEM unit exhibit); no current_operator in input."
+GC767,Green Canyon Block 767,,unverified,,,low,none found,,No source found for GC767.
+ST296,South Timbalier Block 296,,unverified,,,low,not checked,,Not searched within time budget.
+WR272,Monument,Equinor,unverified,2020,,low,https://ogj.com/exploration-development/discoveries/article/14173464/equinors-monument-discovery-provides-indication-of-productive-reservoir-interval,https://ogj.com/exploration-development/discoveries/article/14173464/equinors-monument-discovery-provides-indication-of-productive-reservoir-interval,Sources place Monument on WR271/272/316; 2020 is the announcement year; no current_operator in input to compare.
+WLDMC204,WLDMC204,,unverified,,,low,not checked,,Not searched within time budget.
+GC035,Tabasco,Beacon Offshore,unverified,,,medium,https://hartenergy.com/activity-highlights/first-exploratory-planned-tabasco-prospect-green-canyon-block-35-190727,https://ridgewoodenergy.com/investment/tabasco-project/,Tabasco is a discovery under evaluation operated by Beacon; no current_operator in input to compare.
+WR848,Walker Ridge Block 848,,unverified,,,low,not checked,,Not searched within time budget.
+KC102,Tiber,BP,unverified,2009,,high,https://en.wikipedia.org/wiki/Tiber_Oil_Field,https://en.wikipedia.org/wiki/Tiber_Oil_Field,Tiber discovered 2009 (BP 62%); no current_operator in input to compare.
+WLDGB949,WLDGB949,,unverified,,,low,not checked,,Not searched within time budget.
+WLDDC269,WLDDC269,,unverified,,,low,not checked,,Not searched within time budget.
+WLDGC376,WLDGC376,,unverified,,,low,not checked,,Not searched within time budget.
+WLDMC943,WLDMC943,,unverified,,,low,not checked,,Not searched within time budget.

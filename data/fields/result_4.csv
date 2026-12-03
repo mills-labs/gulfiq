@@ -1,0 +1,85 @@
+field_code,common_name,operator_verified,operator_agrees,discovery_year,first_production_year,confidence,name_source,operator_source,notes
+GC826,Mad Dog,BP,yes,1998,2005,high,https://en.wikipedia.org/wiki/Mad_Dog_oil_field,https://en.wikipedia.org/wiki/Mad_Dog_oil_field,Sources agree BP operates (60.5% WI) and first production was January 2005; discovery month differs (May vs November 1998).
+AC857,"Perdido (Great White, Silvertip, Tobago hub)",Shell,yes,,2010,high,https://ogj.com/general-interest/companies/article/17282610/shell-begins-production-at-perdido,https://www.offshore-technology.com/projects/perdido/,Perdido spar sits on AC 857 and is Shell-operated; one source gives 2011 as start of commercial production.
+GC205,Genesis,Talos Energy,yes,,1999,medium,"https://www.gem.wiki/Genesis_(GC205)_-_Talos_Oil_and_Gas_Asset_(Federal_offshore,_United_States)","https://www.gem.wiki/Genesis_(GC205)_-_Talos_Oil_and_Gas_Asset_(Federal_offshore,_United_States)",Spar originally developed with Chevron as operator (first production January 1999 per Wood Mackenzie); Talos is now listed as operator.
+MC392,Appomattox (with Vicksburg),Shell,yes,2010,2019,high,https://www.offshore-technology.com/projects/appomattox-deepwater-development-gulf-of-mexico/,https://www.offshore-technology.com/projects/appomattox-deepwater-development-gulf-of-mexico/,Discovery well on MC 392 in March 2010; Shell about 79% and CNOOC about 21% per the cited reports.
+MC773,Devils Tower / Kodiak,Kosmos Energy,yes,,2004,medium,https://ports.marinelink.com/oilrigs/rig/devils-tower-mc773--kosmos,https://woodmac.com/reports/upstream-oil-and-gas-kodiak-mc-771-8788261,"Devils Tower spar is on MC 773 (first oil May 2004, Eni-operated in an older report); Kodiak (MC 727/771, BP discovery 2008, first production 2016) is a Kosmos-operated tieback."
+EI238,Eugene Island Block 238,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MI623,Matagorda Island Block 623,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MC429,Ariel (Na Kika),BP,yes,,,medium,https://ports.marinelink.com/oilrigs/rig/ariel-mc429--bp,https://ports.marinelink.com/oilrigs/rig/ariel-mc429--bp,Ariel spans MC 429/430 and ties to the BP-operated Na Kika host; sources give 2003 (Na Kika) and 2004 (Ariel) for start-up so no year is entered.
+GI043,Grand Isle Block 43,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MC252,Mississippi Canyon Block 252,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+ST052,South Timbalier Block 52,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+ST190,South Timbalier Block 190,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GA209,Galveston Block 209,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+EB945,East Breaks Block 945,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+SS349,Ship Shoal Block 349,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MP311,Main Pass Block 311,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+AC859,Tobago,Shell,yes,,,medium,https://www.offshore-mag.com/field-development/article/16792537/spar-planned-for-perdido-fields-in-ultra-deep-gulf,https://www.data.bsee.gov/PDFDocs/Scan/UNITS/2/2076.pdf,"Tobago is reported on AC 859 in about 9,600 ft; BSEE unit letters show Shell as operator of the AC 859 Unit; exact article-to-block link not re-confirmed."
+AT575,Atwater Valley Block 575,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC112,Green Canyon Block 112,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+SM115,South Marsh Island Block 115,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+BA105A,BA105A,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+WC180,West Cameron Block 180,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+EI361,Eugene Island Block 361,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+WC192,West Cameron Block 192,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MP259,Main Pass Block 259,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC243,Green Canyon Block 243,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+EI292,Eugene Island Block 292,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC110,Green Canyon Block 110,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MP144,Main Pass Block 144,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GB189,Garden Banks Block 189,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+VK962,Viosca Knoll Block 962,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+SM009,South Marsh Island Block 9,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC627,Green Canyon Block 627,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+VR214,Vermilion Block 214,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+VR164,Vermilion Block 164,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GB462,Garden Banks Block 462,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GI041,Grand Isle Block 41,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MC782,Mississippi Canyon Block 782,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+VR370,Vermilion Block 370,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+WC045,West Cameron Block 45,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+SM236,South Marsh Island Block 236,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+SM137,South Marsh Island Block 137,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+SS239,Ship Shoal Block 239,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+EI057,Eugene Island Block 57,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC385,Green Canyon Block 385,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+SM223,South Marsh Island Block 223,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+ST311,South Timbalier Block 311,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+EC071,East Cameron Block 71,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+WD133,West Delta Block 133,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+HI129,High Island Block 129,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+HI557A,HI557A,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MP273,Main Pass Block 273,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+VR191,Vermilion Block 191,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GB244,Garden Banks Block 244,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MC506,Mississippi Canyon Block 506,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+EB430,East Breaks Block 430,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+WC055,West Cameron Block 55,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+VR342,Vermilion Block 342,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+SM160,South Marsh Island Block 160,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MP308,Main Pass Block 308,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+SS139,Ship Shoal Block 139,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MP127,Main Pass Block 127,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC448,Green Canyon Block 448,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MC299,Mississippi Canyon Block 299,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC195,Green Canyon Block 195,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC078,Green Canyon Block 78,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+EB668,East Breaks Block 668,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MC751,Mississippi Canyon Block 751,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC646,Green Canyon Block 646,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+VK821,Viosca Knoll Block 821,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+WLDGC124,WLDGC124,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+WR969,Walker Ridge Block 969,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MC560,Mississippi Canyon Block 560,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC070,Green Canyon Block 70,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+KC292,Keathley Canyon Block 292,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+PI525,Port Isabel Block 525,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+WLDKC681,WLDKC681,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MC561,Mississippi Canyon Block 561,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+WLDAT182,WLDAT182,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC723,Green Canyon Block 723,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+KC096,Keathley Canyon Block 96,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+GC069,Green Canyon Block 69,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+WLDKC093,WLDKC093,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.
+MC555,Mississippi Canyon Block 555,,unverified,,,low,not checked,,Not checked: shared web search limit was reached before this field was searched.

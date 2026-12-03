@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Data: large public BSEE downloads and the built database. Rebuild with the steps in README.md.
+data/raw/
+data/extracted/
+data/oilview.duckdb
+data/oilview.duckdb.wal
+
+# Verification: keep REPORT.md and the small scripts, drop the large intermediate files.
+data/verification/pdf/
+data/verification/ogora_own.json
+
+# Streamlit
+.streamlit/secrets.toml

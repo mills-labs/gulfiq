@@ -1,0 +1,85 @@
+field_code,common_name,operator_verified,operator_agrees,discovery_year,first_production_year,confidence,name_source,operator_source,notes
+GC743,Atlantis,BP,yes,1998,2007,high,https://en.wikipedia.org/wiki/Atlantis_Oil_Field,https://en.wikipedia.org/wiki/Atlantis_Oil_Field,Discovery well was on GC699; GC743 holds the Atlantis-6 appraisal well.
+GC654,Shenzi,Woodside Energy,yes,2002,2009,high,https://www.offshore-technology.com/projects/shenzi/,https://www.offshore-technology.com/projects/shenzi-north-oil-and-gas-field-us/,"Field spans GC609/610/653/654; originally BHP-operated, Woodside after the 2022 BHP petroleum merger."
+EW873,Lobster / Oyster,Talos Energy,yes,,,medium,https://ports.marinelink.com/oilrigs/rig/lobsteroyster-ew873--talos,https://www.data.bsee.gov/PDFDocs/Scan/PLANS/53/53702.pdf,Operator from a 2023 BSEE plan; name from a rig-tracking site that also mentions EnVen.
+VK990,Pompano,Talos Energy,yes,,,medium,https://ports.marinelink.com/oilrigs/rig/pompano-vk990--talos-petroleum,https://ports.marinelink.com/oilrigs/rig/pompano-vk990--talos-petroleum,Originally BP; Stone Energy bought it from BP and Talos holds it after the Stone combination.
+GC158,Brutus,Talos Energy,yes,,,medium,https://ports.marinelink.com/oilrigs/rig/brutus-gc158--talos,https://ports.marinelink.com/oilrigs/rig/brutus-gc158--talos,Shell sold Brutus/Glider to EnVen in 2016 (OGJ); the EnVen-to-Talos transfer was not directly verified.
+GC562,K2,Anadarko Petroleum (Occidental subsidiary),yes,1999,2005,medium,https://ports.marinelink.com/oilrigs/rig/k2-gc562--anadarko,https://www.ogj.com/exploration-development/article/17250591/anadarko-gulf-tie-back-drilling-program-adds-oil-discoveries,"Subsea tieback to Marco Polo (GC608); Eni operated early, Anadarko from 2007."
+WD030,West Delta Block 30,Cox Operating,no,1948,,low,none found,https://www.offshore-technology.com/marketdata/oil-gas-field-profile-west-delta-30-heavy-oil-field-us/,"Profile (updated Nov 2024) names Cox Operating, not Array Petroleum; a recent transfer is possible but unverified."
+MO823,Mobile Block 823,W&T Offshore,yes,,,medium,none found,https://www.offshore-technology.com/marketdata/oil-gas-field-profile-mobile-823-conventional-gas-field-us/,Shallow-water gas field; profile lists W&T Offshore as operator.
+MC194,Cognac,Talos Energy,yes,,,medium,https://archives.datapages.com/data/HGS/vol34/no09/12.htm,https://www.data.bsee.gov/PDFDocs/Scan/UNITS/2/2150.pdf,BSEE unit exhibit lists Talos Energy Ventures at 90% of lease G02638; EnVen also reported work there.
+MC682,Tubular Bells,Hess Corporation,yes,2003,2014,high,https://www.offshore-technology.com/projects/tubular-bells-oil-gas-field-us-gulf/,https://ports.marinelink.com/oilrigs/rig/tubular-bells-mc682--hess,Hess operates with Chevron as partner; any post-merger corporate change was not checked.
+MC582,Medusa,Murphy Exploration & Production Company - USA,yes,1999,2003,high,https://ports.marinelink.com/oilrigs/rig/medusa-mc582--murphy,https://www.sec.gov/Archives/edgar/data/0001288403/000156459016014291/wti-10k_20151231.htm,"Murphy 60% operator, W&T holds 15% (FY2015 W&T 10-K)."
+SP061,South Pass Block 61,,unverified,,,low,none found,,One search found no source for this block.
+SP078,South Pass Block 78,,unverified,,,low,not checked,,Not researched within time limit.
+GC254,Allegheny,Eni,yes,,,medium,https://ports.marinelink.com/oilrigs/rig/allegheny-gc254--eni,https://ports.marinelink.com/oilrigs/rig/allegheny-gc254--eni,Enserch was the original operator (1996 filings); Eni listed as operator in later sources.
+MP061,Main Pass Block 61,W&T Offshore,yes,,,medium,none found,https://www.oedigital.com/news/510961-w-t-offshore-buys-six-shallow-water-gom-oil-fields-for-72m,"W&T bought Main Pass 61 from Cox and others, closing January 2024."
+SM073,South Marsh Island Block 73,Byron Energy,yes,,,low,none found,https://www.oedigital.com/amp/news/444727-byron-strikes-pay-at-south-marsh-island,Byron operated SM71 lease in the SM73 field per 2017-2019 sources; current status not confirmed.
+EI276,Eugene Island Block 276,,unverified,,,low,not checked,,Not researched within time limit.
+GC339,Front Runner,Murphy Exploration & Production Company - USA,yes,2001,,medium,https://ports.marinelink.com/oilrigs/rig/front-runner-gc339--murphy,https://ports.marinelink.com/oilrigs/rig/front-runner-gc339--murphy,Field spans GC338/339 with a truss spar; 2001 is the discovery well total-depth date in the source.
+ST135,South Timbalier Block 135,,unverified,,,low,not checked,,Not researched within time limit.
+EW878,Ewing Bank Block 878,,unverified,,,low,not checked,,Not researched within time limit.
+GC478,Mormont,Murphy Exploration & Production Company - USA,yes,2017,2022,medium,https://ports.marinelink.com/oilrigs/rig/mormont-west-gc389--murphy,https://www.oilfieldtechnology.com/drilling-and-production/13042022/murphy-oil-achieves-first-oil-at-deepwater-gulf-of-mexico-project/,"Khaleesi/Mormont/Samurai tie to King's Quay FPS (April 2022 first oil); our record shows production from 2017, which conflicts with this."
+EW305,Ewing Bank Block 305,Talos Energy,yes,,,medium,none found,https://www.offshore-technology.com/?p=164772,GlobalData profile lists Talos Energy Offshore as operator of EW305 shallow-water oil field.
+GB559,Oregano,Shell Offshore Inc.,yes,,2001,medium,https://www.ogj.com/drilling-production/article/17261378/shell-begins-production-at-oregano-oil-field-in-gulf-of-mexico,https://www.ogj.com/drilling-production/article/17261378/shell-begins-production-at-oregano-oil-field-in-gulf-of-mexico,"Subsea tieback to Auger TLP; source is the 2001 start-up article, so current operator is not independently confirmed."
+EB579,Falcon,,unverified,,,low,https://www.ogj.com/general-interest/companies/article/17262462/partners-approve-development-plans-for-deepwater-falcon-field,,Falcon was Pioneer/Mariner operated; sources did not confirm Marubeni as current operator.
+ST021,South Timbalier Block 21,,unverified,,,low,not checked,,Not researched within time limit.
+HI196,High Island Block 196,,unverified,,,low,not checked,,Not researched within time limit.
+MP290,Main Pass Block 290,,unverified,,,low,not checked,,Not researched within time limit.
+WC066,West Cameron Block 66,,unverified,,,low,not checked,,Not researched within time limit.
+GC680,Constitution,Occidental (Anadarko Petroleum),yes,,2006,high,https://www.offshore-technology.com/projects/constitution/,https://www.ogj.com/drilling-production/production-operations/article/17272869/anadarko-starts-caesartonga-green-canyon-oil-flow,Truss spar on GC680 built by Kerr-McGee; also hosts Caesar/Tonga and Ticonderoga tiebacks.
+MC029,Pompano,Talos Energy,yes,,,medium,https://ports.marinelink.com/oilrigs/rig/pompano-i-mc029--talos-petroleum,https://ports.marinelink.com/oilrigs/rig/pompano-i-mc029--talos-petroleum,Listed as Pompano I (MC029); part of the larger Pompano complex.
+EC321,East Cameron Block 321,,unverified,,,low,not checked,,Not researched within time limit.
+PL023,South Pelto Block 23,,unverified,,,low,not checked,,Not researched within time limit.
+EI136,Eugene Island Block 136,,unverified,,,low,not checked,,Not researched within time limit.
+MC281,Mississippi Canyon Block 281,,unverified,,,low,not checked,,Not researched within time limit.
+GC472,Green Canyon Block 472,,unverified,,,low,none found,,One search found no source naming this field.
+VK823,Virgo,W&T Offshore,yes,1997,,high,https://www.sec.gov/Archives/edgar/data/1288403/000156459019005457/wti-10k_20181231.htm,https://www.data.bsee.gov/PDFDocs/Scan/PLANS/36/36341.pdf,Discovered by Total E&P; W&T Energy VI became designated operator in May 2010.
+EI346,Eugene Island Block 346,,unverified,,,low,not checked,,Not researched within time limit.
+EW963,Ewing Bank Block 963,,unverified,,,low,not checked,,Not researched within time limit.
+MP310,Main Pass Block 310,,unverified,,,low,not checked,,Not researched within time limit.
+MC431,Son of Bluto 2,Murphy Exploration & Production Company - USA,yes,,,medium,https://ports.marinelink.com/oilrigs/rig/son-of-bluto-2-mc431--murphy,https://ports.marinelink.com/oilrigs/rig/son-of-bluto-2-mc431--murphy,Single secondary source; tied back to Delta House.
+EI337,Eugene Island Block 337,,unverified,,,low,not checked,,Not researched within time limit.
+SM241,South Marsh Island Block 241,,unverified,,,low,not checked,,Not researched within time limit.
+WR206,Cascade,Murphy Exploration & Production Company - USA,yes,,,high,https://ports.marinelink.com/oilrigs/rig/cascade-wr206--murphy,https://www.sec.gov/Archives/edgar/data/0000717423/000162828026053437/mur-20260630.htm,Cascade/Chinook FPSO BW Pioneer; Petrobras was the original operator.
+WILD,WILD,,unverified,,,low,not checked,,Not researched within time limit.
+MC348,Camden Hills / Appomattox,Shell Offshore Inc.,no,,,medium,https://webarchive.library.unt.edu/web/20161224232152/https:/www.data.boem.gov/homepg/data_center/other/tables/deeptbl2.asp,https://webarchive.library.unt.edu/web/20161224232152/https:/www.data.boem.gov/homepg/data_center/other/tables/deeptbl2.asp,ATP-era name Camden Hills; later BOEM table lists lease G19939 under Appomattox with Shell as operator.
+HI545A,HI545A,,unverified,,,low,not checked,,Not researched within time limit.
+AT037,Atwater Valley Block 37,,unverified,,,low,none found,,One search found no source for this block.
+AC024,Madison,ExxonMobil,yes,,2001,medium,https://corporate.exxonmobil.com/what-we-do/energy-supply/crude-trading/hoops-blend,https://corporate.exxonmobil.com/what-we-do/energy-supply/crude-trading/hoops-blend,"Madison field occupies AC24 and AC25, production began Q4 2001; Hoover-Diana decommissioning contract let 2025."
+MC718,Pluto,Mariner Energy,yes,,,medium,https://boem.gov/newsroom/990804,https://boem.gov/newsroom/990804,"Nickname from BOEM royalty-relief notice; Mariner then operated, field last reported 2011."
+DC618,San Jacinto,,unverified,,,low,https://www.ogj.com/exploration-development/article/17292762/dominion-exploration-production-reports-discovery-on-san-jacinto-prospect,,"Prospect on DC618 was Dominion operated; Eni bought Dominion Gulf assets in 2007 (separate source), so Eni is inference only."
+AT261,Atwater Valley Block 261,,unverified,,,low,none found,,One search found no source for this block.
+ST127,South Timbalier Block 127,,unverified,,,low,not checked,,Not researched within time limit.
+EI032,Eugene Island Block 32,,unverified,,,low,not checked,,Not researched within time limit.
+MP030,Main Pass Block 30,,unverified,,,low,not checked,,Not researched within time limit.
+SS100,Ship Shoal Block 100,,unverified,,,low,not checked,,Not researched within time limit.
+GI018,Grand Isle Block 18,,unverified,,,low,not checked,,Not researched within time limit.
+EI325,Eugene Island Block 325,,unverified,,,low,not checked,,Not researched within time limit.
+HI492A,HI492A,,unverified,,,low,not checked,,Not researched within time limit.
+GC052,Green Canyon Block 52,,unverified,,,low,none found,,One search found no source for this block.
+KC642,Leon,LLOG Exploration Offshore LLC,yes,2014,,high,https://www.offshore-technology.com/projects/leon-castile-deep-water-project-gulf-of-mexico-us/,https://ports.marinelink.com/oilrigs/rig/leon-kc642--llog,Repsol discovered it in October 2014; LLOG became operator in 2019; Leon-Castile tied to Salamanca.
+MC707,Valley Forge,LLOG Exploration Offshore LLC,yes,2004,,medium,https://www.offshore-energy.biz/usa-llog-exploration-provides-update-on-5-deepwater-projects-launches-website,https://www.offshore-energy.biz/usa-llog-exploration-provides-update-on-5-deepwater-projects-launches-website,Subsea manifold used for Biddy Ball and Goose tiebacks; exact source page for the name is uncertain.
+MC074,Praline,LLOG Exploration Offshore LLC,yes,,2021,high,https://www.oedigital.com/news/488664-u-s-gulf-of-mexico-llog-brings-online-praline-field,https://www.worldoil.com/news/2021/6/23/llog-tallies-first-production-from-its-praline-discovery-in-mississippi-canyon-block,Subsea tieback to Talos-operated Pompano; first production June 2021.
+SM027,South Marsh Island Block 27,,unverified,,,low,not checked,,Not researched within time limit.
+VR153,Vermilion Block 153,,unverified,,,low,not checked,,Not researched within time limit.
+MP287,Main Pass Block 287,,unverified,,,low,not checked,,Not researched within time limit.
+MC387,Nearly Headless Nick,Murphy Exploration & Production Company - USA,yes,,2019,medium,https://woodmac.com/reports/upstream-oil-and-gas-nearly-headless-nick-mc-387-61423020,https://ports.marinelink.com/oilrigs/rig/mc387--murphy,"Discovered by LLOG, tied to Delta House; source says online November 2019, our record starts 2018."
+MP062,Main Pass Block 62,,unverified,,,low,not checked,,Not researched within time limit.
+MC445,Mississippi Canyon Block 445,,unverified,,,low,not checked,,Not researched within time limit.
+CA043,Chandeleur Block 43,,unverified,,,low,not checked,,Not researched within time limit.
+MC257,Red Zinger,LLOG Exploration Offshore LLC,no,,2018,low,https://woodmac.com/reports/upstream-oil-and-gas-red-zinger-mc-257-48558193,https://www.data.boem.gov/PDFDocs/Scan/PLANS/63/63760.pdf,"Sources (2017-2019) name LLOG as operator, not Beacon; a later change of operator is possible but unverified."
+VK864,Viosca Knoll Block 864,,unverified,,,low,not checked,,Not researched within time limit.
+WLDWR098,WLDWR098,,unverified,,,low,not checked,,Not researched within time limit.
+MC699,Mississippi Canyon Block 699,,unverified,,,low,not checked,,Not researched within time limit.
+MC509,Mississippi Canyon Block 509,,unverified,,,low,not checked,,Not researched within time limit.
+EB197,East Breaks Block 197,,unverified,,,low,not checked,,Not researched within time limit.
+WLDKC814,WLDKC814,,unverified,,,low,not checked,,Not researched within time limit.
+GB412,Garden Banks Block 412,,unverified,,,low,not checked,,Not researched within time limit.
+GB873,Garden Banks Block 873,,unverified,,,low,not checked,,Not researched within time limit.
+WLDGB605,WLDGB605,,unverified,,,low,not checked,,Not researched within time limit.
+GC520,Green Canyon Block 520,,unverified,,,low,not checked,,Not researched within time limit.
+GB958,Garden Banks Block 958,,unverified,,,low,not checked,,Not researched within time limit.
+GC691,Green Canyon Block 691,,unverified,,,low,not checked,,Not researched within time limit.
+GC162,Green Canyon Block 162,,unverified,,,low,not checked,,Not researched within time limit.
+MC162,Mississippi Canyon Block 162,,unverified,,,low,not checked,,Not researched within time limit.
